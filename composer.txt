@@ -1,0 +1,15 @@
+# SUNSWEEP PHP Composer Dependencies
+
+Install these libraries in your project directory:
+
+composer require kreait/firebase-php
+composer require firebase/php-jwt
+composer require phpmailer/phpmailer
+composer require twilio/sdk
+composer require php-ml/php-ml
+
+# Notes:
+- 'kreait/firebase-php' handles connection to Firebase Realtime Database
+- 'phpmailer/phpmailer' is used to send email notifications
+- 'twilio/sdk' is optional and used only if SMS alerting is enabled
+- 'php-ml/php-ml' enables local machine learning (for log prediction, etc.)
